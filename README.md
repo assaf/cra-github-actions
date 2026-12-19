@@ -12,7 +12,7 @@ One row per repository (plus any running runs on top), in GitHub's run colors: y
 
 ## Install
 
-1. **Settings ▸ Plugins** in Cra → **Add Plugin…** → pick `cra-github-actions-plugin.zip` (or the unpacked folder's parent via **Reload Plugins** once copied to `~/Library/Application Support/Cra/LiveFolderPlugins/assaf.github-actions/`).
+1. Zip the three files (`zip -j cra-github-actions-plugin.zip manifest.json main.js icon.svg` — the archive must have them at its root), then **Settings ▸ Plugins** in Cra → **Add Plugin…** → pick the zip. Alternatively copy the folder to `~/Library/Application Support/Cra/LiveFolderPlugins/assaf.github-actions/` and click **Reload Plugins**.
 2. Command palette → **New GitHub Actions Live Folder**, or sidebar **Live Folders ▸ GitHub Actions**.
 
 It uses your signed-in GitHub session in the moment's Space profile — no token. Refreshes every 60 s by default.
